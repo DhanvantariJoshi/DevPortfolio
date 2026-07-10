@@ -8,7 +8,7 @@ import {
   FaAward,
 } from "react-icons/fa";
 
-import aboutImage from "../../assets/images/about.JPEG";
+import aboutImage from "../../assets/images/about.jpeg";
 
 function About() {
   return (

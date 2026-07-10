@@ -11,10 +11,10 @@ import {
   FaStar,
 } from "react-icons/fa";
 
-import award1 from "../../assets/images/about.JPEG";
-import award2 from "../../assets/images/about.JPEG";
-import award3 from "../../assets/images/about.JPEG";
-import award4 from "../../assets/images/about.JPEG";
+import award1 from "../../assets/images/about.jpeg";
+import award2 from "../../assets/images/about.jpeg";
+import award3 from "../../assets/images/about.jpeg";
+import award4 from "../../assets/images/about.jpeg";
 
 const achievements = [
   {

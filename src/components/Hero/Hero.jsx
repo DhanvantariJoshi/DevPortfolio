@@ -9,7 +9,7 @@ import {
   FaDownload,
 } from "react-icons/fa";
 
-import profile from "../../assets/images/profile.JPEG";
+import profile from "../../assets/images/profile.jpeg";
 
 function Hero() {
   return (
