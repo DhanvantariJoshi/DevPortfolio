@@ -11,32 +11,34 @@ import {
   FaStar,
 } from "react-icons/fa";
 
-import award1 from "../../assets/images/about.jpeg";
-import award2 from "../../assets/images/about.jpeg";
-import award3 from "../../assets/images/about.jpeg";
-import award4 from "../../assets/images/about.jpeg";
+import award1 from "../../assets/images/Achievment/emtechspotaward2022.jpeg";
+import award2 from "../../assets/images/Achievment/emtechSpotAward2023.jpeg";
+import award3 from "../../assets/images/Achievment/excllanceAward2024.jpeg";
+import award4 from "../../assets/images/Achievment/emtechsparkAward2025.jpeg";
+import award5 from "../../assets/images/Achievment/patontheback2026.jpeg";
+
 
 const achievements = [
   {
     image: award1,
-    title: "Excellence Award",
+    title: "Spot Award",
     year: "2022",
-    company: "BridgeNext",
+    company: "Emtec",
     description:
-      "Recognized for outstanding contribution towards automation framework development and delivering quality software solutions.",
+      "Recognized for outstanding performance and valuable contributions toward delivering high-quality automation solutions while ensuring timely project execution.",
 
-    tags: ["Automation", "Innovation", "Quality"],
+    tags: ["Automation", "Performance", "Recognition"],
   },
 
   {
     image: award2,
     title: "Spot Award",
     year: "2023",
-    company: "BridgeNext",
+    company: "Emtec",
     description:
-      "Awarded for delivering critical automation features ahead of schedule while maintaining excellent quality.",
+      "Awarded for exceptional ownership, consistent delivery, and significant contributions to automation initiatives that improved project efficiency.",
 
-    tags: ["Playwright", "Delivery", "Teamwork"],
+    tags: ["Automation", "Ownership", "Delivery"],
   },
 
   {
@@ -45,20 +47,31 @@ const achievements = [
     year: "2024",
     company: "BridgeNext",
     description:
-      "Recognized for continuous improvement, framework enhancement and automation excellence.",
+      "Honored for outstanding commitment, continuous improvement, and excellence in delivering high-quality automation solutions while contributing to organizational success.",
 
-    tags: ["Framework", "Leadership", "Automation"],
+    tags: ["Excellence", "Automation", "Innovation"],
   },
 
   {
     image: award4,
-    title: "Pat On The Back",
+    title: "Spark Award",
     year: "2025",
-    company: "EG India",
+    company: "BridgeNext",
     description:
-      "Received appreciation for AI Automation initiatives and exceptional ownership of enterprise projects.",
+      "Recognized for valuable contributions, dedication, and consistent performance that positively impacted the organization and project success.",
 
-    tags: ["AI", "Banking", "Ownership"],
+    tags: ["Recognition", "Contribution", "Teamwork"],
+  },
+
+  {
+    image: award5,
+    title: "Pat On The Back Award",
+    year: "2026",
+    company: "Tietoevry",
+    description:
+      "Received the 'Pat On The Back Award' for advancing test automation with strong technical skills, ownership, and commitment to delivering quality engineering solutions.",
+
+    tags: ["Test Automation", "Ownership", "Technical Excellence"],
   },
 ];
 
