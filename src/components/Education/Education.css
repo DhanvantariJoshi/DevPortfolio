@@ -1,0 +1,177 @@
+.education{
+    background:#0F172A;
+}
+
+.education-container{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    margin-top:50px;
+
+}
+
+.education-card{
+
+    background:#1E293B;
+    border-radius:18px;
+    padding:35px;
+    border:1px solid transparent;
+    transition:.3s;
+
+}
+
+.education-card:hover{
+
+    border-color:#38BDF8;
+    transform:translateY(-8px);
+
+}
+
+.card-heading{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:30px;
+
+}
+
+.card-heading svg{
+
+    font-size:28px;
+    color:#38BDF8;
+
+}
+
+.card-heading h3{
+
+    color:white;
+    font-size:26px;
+
+}
+
+.education-item{
+
+    display:flex;
+    gap:20px;
+    position:relative;
+    padding-bottom:25px;
+
+}
+
+.timeline-dot{
+
+    width:16px;
+    height:16px;
+    border-radius:50%;
+    background:#38BDF8;
+    margin-top:8px;
+
+}
+
+.education-item h4{
+
+    color:#38BDF8;
+    font-size:22px;
+    margin-bottom:8px;
+
+}
+
+.education-item h5{
+
+    color:white;
+    font-size:18px;
+    margin-bottom:12px;
+
+}
+
+.education-item p{
+
+    display:flex;
+    gap:10px;
+    align-items:center;
+    color:#CBD5E1;
+    margin-bottom:10px;
+
+}
+
+.education-item span{
+
+    color:#94A3B8;
+
+}
+
+.duration{
+
+    margin-top:15px;
+    display:inline-block;
+    background:#2563EB;
+    color:white;
+    padding:8px 16px;
+    border-radius:20px;
+
+}
+
+.certificate{
+
+    background:#111827;
+    padding:18px;
+    border-radius:12px;
+    margin-bottom:18px;
+    transition:.3s;
+
+}
+
+.certificate:hover{
+
+    background:#2563EB;
+
+}
+
+.certificate h4{
+
+    color:white;
+    margin-bottom:8px;
+    font-size:17px;
+
+}
+
+.certificate span{
+
+    color:#CBD5E1;
+    font-size:14px;
+
+}
+
+@media(max-width:900px){
+
+.education-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.education-card{
+
+padding:25px;
+
+}
+
+.card-heading h3{
+
+font-size:22px;
+
+}
+
+.education-item h4{
+
+font-size:20px;
+
+}
+
+}

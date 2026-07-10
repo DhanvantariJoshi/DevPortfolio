@@ -1,0 +1,55 @@
+main{
+
+    width:100%;
+
+    overflow:hidden;
+}
+
+/* Alternate Background */
+
+#about,
+#experience,
+#achievement,
+#contact{
+
+    background:#111827;
+}
+
+#skills,
+#projects,
+#education{
+
+    background:#0f172a;
+}
+
+/* Section Animation */
+
+section{
+
+    position:relative;
+
+}
+
+/* Selection */
+
+::selection{
+
+    background:#38bdf8;
+
+    color:white;
+}
+
+/* Prevent horizontal scroll */
+
+html,
+body{
+
+    overflow-x:hidden;
+}
+
+/* Smooth Transition */
+
+*{
+
+    transition:background .3s,color .3s;
+}
